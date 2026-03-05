@@ -1,0 +1,60 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+button {
+  background: linear-gradient(135deg, #8B7355 0%, #6B5344 100%);
+  color: #D4AF37;
+  border: 4px solid #D4AF37;
+  padding: 15px 35px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 0;
+  cursor: pointer;
+  box-shadow: 
+    0 0 0 2px #6B5344,
+    0 8px 16px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: 'Georgia', serif;
+  position: relative;
+  opacity: 0.8;
+}
+
+button::before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  border: 2px solid #ffd700;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #9B8B7E 0%, #8B7355 100%);
+  box-shadow: 
+    0 0 0 2px #6B5344,
+    0 12px 24px rgba(0, 0, 0, 0.6),
+    0 0 30px rgba(212, 175, 55, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+button:active {
+  box-shadow: 
+    0 0 0 2px #8b0000,
+    0 4px 8px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transform: translateY(1px);
+}
